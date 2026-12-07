@@ -51,6 +51,7 @@ a different tree.
   late September, no flowers outside May, no red autumn colour on the chestnut
   itself).
 - Tokens: not measured in this session.
+- Iteration 2: three held-out reviewers (accuracy, code, visual/UX) who had not built v1. Their fixes: flowers/ripe conkers gated to their true months, branch-tip buds, no ski-piste stripe, fewer controls (one speed button, no tick row), capped conkers, DPR-sharp canvas, and corrected duck/miner/bud claims.
 
 ```sh
 pnpm install
