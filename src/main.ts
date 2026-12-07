@@ -158,6 +158,7 @@ const draw = (now: number): void => {
   // distant park trees (maples/oaks give the fiery autumn colour, not the chestnut)
   for (let i = 0; i < 9; i++) {
     const x = 620 + i * 34, y = GROUND - 58 - (i % 3) * 10;
+    ctx.strokeStyle = '#5d4a38'; ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(x, GROUND); ctx.lineTo(x, y + 18); ctx.stroke();
     ctx.fillStyle = mi === 9 ? ['#c96a2e', '#d99a35', '#a84f28'][i % 3]! : mixCol(p.leafCol, '#5d7d55', 0.4);
     if (p.leaf > 0.05) { ctx.globalAlpha = 0.85; ctx.beginPath(); ctx.arc(x, y, 24, 0, 6.29); ctx.fill(); }
     else { ctx.strokeStyle = '#5d4a38'; ctx.lineWidth = 2.5; ctx.beginPath(); ctx.moveTo(x, GROUND); ctx.lineTo(x, y + 12); ctx.moveTo(x, y + 22); ctx.lineTo(x - 10, y + 4); ctx.moveTo(x, y + 22); ctx.lineTo(x + 10, y + 2); ctx.stroke(); }
